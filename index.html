@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CipherTap</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="backgrnd" id="backgrnd">
+    <div class="game-card" id="game-card">
+        <div class="gamehead" id="gamehead">
+            <h1 class="gamelogo" id="gamelogo">
+                <img src="/hashtag-square-svgrepo-com.svg" alt="" srcset="" class="logo-img">
+                CipherTap
+            </h1>
+            <button class="light" id="light">
+                <img src="/sun-svgrepo-com.svg" alt="" srcset="" class="lightimg">
+            </button>
+            <button class="dark" id="dark">
+                <img src="/moon-svgrepo-com.svg" alt="" class="darkimg">
+            </button>
+        </div>
+        <div class="textdiv">
+            <div style="display: flex; flex-direction: column; height: 130px; justify-content: space-around; align-items: left;">
+                <p class="attempts" id="attempts">
+                    Attempts: &nbsp;<span class="attemptCount" id="attemptCount">0</span>
+                </p>
+                <h1 class="guessNumber" id="guessNumber">
+                    Guess the Number
+                </h1>
+                <p class="directions" id="directions">
+                    Enter a whole number between 1 and 100.
+                </p>
+            </div>
+            <input type="text" placeholder="1-100" class="inputbox" id="inputbox">
+            <p class="low-feedback" id="low-feedback">
+                <img src="/up-arrow-svgrepo-com.svg" alt="" srcset="" class="lightarrow" id="lightarrow-low">
+                <img src="/up-arrow-svgrepo-com-2.svg" alt="" srcset="" class="darkarrow" id="darkarrow-low" style="display: none;">
+                Too low - try a higher number
+            </p>
+            <p class="high-feedback" id="high-feedback">
+                <img src="/down-arrow-svgrepo-com.svg" alt="" srcset="" class="lightarrow" id="lightarrow-high">
+                <img src="/down-arrow-svgrepo-com-2.svg" alt="" srcset="" class="darkarrow" id="darkarrow-high">
+                Too high - try a lower number
+            </p>
+            <p class="errormsg" id="errormsg">
+                <img src="/error-svgrepo-com-2.svg" alt="" srcset="" class="lighterror" id="lighterror">
+                <img src="/error-svgrepo-com.svg" alt="" srcset="" class="darkerror" id="darkerror">
+                Enter a whole number between 1 and 100
+            </p>
+            <button class="submit-btn" id="submit-btn">
+                Submit Guess
+            </button>
+            <button class="reset-btn" id="reset-btn">
+                Reset Game
+            </button>
+        </div>
+    </div>
+    <div class="modalwindow" id="modalwindow">
+        <div class="overlaycard" id="overlaycard">
+            <div class="successbox">
+                <img src="/check-svgrepo-com-2.svg" alt="" srcset="" class="darksuccess" id="darksuccess">
+                <img src="/check-svgrepo-com.svg" alt="" srcset="" class="lightsuccess" id="lightsuccess">
+            </div>
+            <p class="nailedtxt" id="nailedtxt">
+                You nailed it!
+            </p>
+            <p class="nailedsesc" id="nailedsesc">
+                You guessed <span class="rightnumber" id="rightnumber"></span> in <span class="rightnum" id="attemptCount"></span>attemps.
+            </p>
+            <button class="play-again" id="play-again">
+                Play Again
+            </button>
+        </div>
+    </div>
+
+</body>
+<script src="index.js"></script>
+</html>
